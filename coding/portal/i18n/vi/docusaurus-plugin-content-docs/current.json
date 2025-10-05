@@ -1,0 +1,10 @@
+{
+  "version.label": {
+    "message": "Tiếp theo",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.♾ 90 ngày cùng DevOps": {
+    "message": "♾ 90 ngày cùng DevOps",
+    "description": "The label for category ♾ 90 ngày cùng DevOps in sidebar tutorialSidebar"
+  }
+}
